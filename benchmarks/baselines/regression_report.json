@@ -1,0 +1,890 @@
+{
+  "schema_version": "3",
+  "timestamp_utc": "2026-04-16T09:09:42.216552+00:00",
+  "config_path": "benchmarks/golden_scenes_config.yaml",
+  "golden_dir": "benchmarks/golden_scenes",
+  "output_dir": "benchmarks/baselines/regression_run",
+  "frame_count": 1,
+  "scenes_tested": [
+    "l1_only",
+    "l1l2_composite",
+    "l1l2l3_composite"
+  ],
+  "all_passed": true,
+  "array_comparisons": [
+    {
+      "name": "l1_only/path_loss_map_vs_golden",
+      "passed": true,
+      "max_relative_error": 0.0,
+      "max_absolute_error_db": 0.0,
+      "mean_absolute_error_db": 0.0,
+      "rel_tol": 0.0001,
+      "abs_tol": 0.01,
+      "shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-5"
+    },
+    {
+      "name": "l1_only/path_loss_map_file_written",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1_only/frame_000000_path_loss_map.npy"
+    },
+    {
+      "name": "l1_only/product_file_written/path_loss_map",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1_only/frame_000000_path_loss_map.npy"
+    },
+    {
+      "name": "l1_only/product_file_written/visibility_mask",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1_only/frame_000000_visibility_mask.npy"
+    },
+    {
+      "name": "l1_only/product_file_written/elevation_field",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1_only/frame_000000_elevation_field.npy"
+    },
+    {
+      "name": "l1_only/product_file_written/azimuth_field",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1_only/frame_000000_azimuth_field.npy"
+    },
+    {
+      "name": "l1_only/product_shape/path_loss_map",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1_only/product_typed_state_linkage/path_loss_map",
+      "passed": true,
+      "required_state": null,
+      "detail": {
+        "frame_id": "20250103T000000Z_nosat"
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1_only/product_shape/visibility_mask",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1_only/product_typed_state_linkage/visibility_mask",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1_only/product_shape/elevation_field",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1_only/product_typed_state_linkage/elevation_field",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1_only/product_shape/azimuth_field",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1_only/product_typed_state_linkage/azimuth_field",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1_only/output_shape_matches_grid",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1_only/frame_id_traceability",
+      "passed": true,
+      "actual": "20250103T000000Z_nosat",
+      "ac": "AC-4"
+    },
+    {
+      "name": "l1_only/reproducibility_run1_vs_run2",
+      "passed": true,
+      "max_relative_error": 0.0,
+      "max_absolute_error_db": 0.0,
+      "mean_absolute_error_db": 0.0,
+      "rel_tol": 1e-06,
+      "abs_tol": 1e-06,
+      "shape": [
+        256,
+        256
+      ],
+      "ac": "AC-6"
+    },
+    {
+      "name": "l1l2_composite/path_loss_map_vs_golden",
+      "passed": true,
+      "max_relative_error": 0.0,
+      "max_absolute_error_db": 0.0,
+      "mean_absolute_error_db": 0.0,
+      "rel_tol": 0.0001,
+      "abs_tol": 0.01,
+      "shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-5"
+    },
+    {
+      "name": "l1l2_composite/path_loss_map_file_written",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2_composite/frame_000000_path_loss_map.npy"
+    },
+    {
+      "name": "l1l2_composite/product_file_written/path_loss_map",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2_composite/frame_000000_path_loss_map.npy"
+    },
+    {
+      "name": "l1l2_composite/product_file_written/visibility_mask",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2_composite/frame_000000_visibility_mask.npy"
+    },
+    {
+      "name": "l1l2_composite/product_file_written/elevation_field",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2_composite/frame_000000_elevation_field.npy"
+    },
+    {
+      "name": "l1l2_composite/product_file_written/azimuth_field",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2_composite/frame_000000_azimuth_field.npy"
+    },
+    {
+      "name": "l1l2_composite/product_file_written/terrain_blockage",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2_composite/frame_000000_terrain_blockage.npy"
+    },
+    {
+      "name": "l1l2_composite/product_shape/path_loss_map",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2_composite/product_typed_state_linkage/path_loss_map",
+      "passed": true,
+      "required_state": null,
+      "detail": {
+        "frame_id": "20250103T000000Z_nosat"
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2_composite/product_shape/visibility_mask",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2_composite/product_typed_state_linkage/visibility_mask",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2_composite/product_shape/elevation_field",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2_composite/product_typed_state_linkage/elevation_field",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2_composite/product_shape/azimuth_field",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2_composite/product_typed_state_linkage/azimuth_field",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2_composite/product_shape/terrain_blockage",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2_composite/product_typed_state_linkage/terrain_blockage",
+      "passed": true,
+      "required_state": "terrain",
+      "detail": {
+        "state_type": "TerrainState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2_composite/output_shape_matches_grid",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2_composite/frame_id_traceability",
+      "passed": true,
+      "actual": "20250103T000000Z_nosat",
+      "ac": "AC-4"
+    },
+    {
+      "name": "l1l2_composite/reproducibility_run1_vs_run2",
+      "passed": true,
+      "max_relative_error": 0.0,
+      "max_absolute_error_db": 0.0,
+      "mean_absolute_error_db": 0.0,
+      "rel_tol": 1e-06,
+      "abs_tol": 1e-06,
+      "shape": [
+        256,
+        256
+      ],
+      "ac": "AC-6"
+    },
+    {
+      "name": "l1l2l3_composite/path_loss_map_vs_golden",
+      "passed": true,
+      "max_relative_error": 0.0,
+      "max_absolute_error_db": 0.0,
+      "mean_absolute_error_db": 0.0,
+      "rel_tol": 0.0001,
+      "abs_tol": 0.01,
+      "shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-5"
+    },
+    {
+      "name": "l1l2l3_composite/path_loss_map_file_written",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2l3_composite/frame_000000_path_loss_map.npy"
+    },
+    {
+      "name": "l1l2l3_composite/product_file_written/path_loss_map",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2l3_composite/frame_000000_path_loss_map.npy"
+    },
+    {
+      "name": "l1l2l3_composite/product_file_written/visibility_mask",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2l3_composite/frame_000000_visibility_mask.npy"
+    },
+    {
+      "name": "l1l2l3_composite/product_file_written/elevation_field",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2l3_composite/frame_000000_elevation_field.npy"
+    },
+    {
+      "name": "l1l2l3_composite/product_file_written/azimuth_field",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2l3_composite/frame_000000_azimuth_field.npy"
+    },
+    {
+      "name": "l1l2l3_composite/product_file_written/terrain_blockage",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2l3_composite/frame_000000_terrain_blockage.npy"
+    },
+    {
+      "name": "l1l2l3_composite/product_file_written/urban_residual",
+      "passed": true,
+      "ac": "AC-7",
+      "actual": "/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/benchmarks/baselines/regression_run/l1l2l3_composite/frame_000000_urban_residual.npy"
+    },
+    {
+      "name": "l1l2l3_composite/product_shape/path_loss_map",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/product_typed_state_linkage/path_loss_map",
+      "passed": true,
+      "required_state": null,
+      "detail": {
+        "frame_id": "20250103T000000Z_nosat"
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2l3_composite/product_shape/visibility_mask",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/product_typed_state_linkage/visibility_mask",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2l3_composite/product_shape/elevation_field",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/product_typed_state_linkage/elevation_field",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2l3_composite/product_shape/azimuth_field",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/product_typed_state_linkage/azimuth_field",
+      "passed": true,
+      "required_state": "entry",
+      "detail": {
+        "state_type": "EntryWaveState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2l3_composite/product_shape/terrain_blockage",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/product_typed_state_linkage/terrain_blockage",
+      "passed": true,
+      "required_state": "terrain",
+      "detail": {
+        "state_type": "TerrainState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2l3_composite/product_shape/urban_residual",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/product_typed_state_linkage/urban_residual",
+      "passed": true,
+      "required_state": "urban",
+      "detail": {
+        "state_type": "UrbanRefinementState",
+        "state_frame_id": "20250103T000000Z_nosat",
+        "frame_frame_id": "20250103T000000Z_nosat",
+        "frame_id_match": true,
+        "grid_match": true
+      },
+      "ac": "AC-4 / AC-7"
+    },
+    {
+      "name": "l1l2l3_composite/output_shape_matches_grid",
+      "passed": true,
+      "actual_shape": [
+        256,
+        256
+      ],
+      "expected_shape": [
+        256,
+        256
+      ],
+      "ac": "AC-1 / AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/frame_id_traceability",
+      "passed": true,
+      "actual": "20250103T000000Z_nosat",
+      "ac": "AC-4"
+    },
+    {
+      "name": "l1l2l3_composite/reproducibility_run1_vs_run2",
+      "passed": true,
+      "max_relative_error": 0.0,
+      "max_absolute_error_db": 0.0,
+      "mean_absolute_error_db": 0.0,
+      "rel_tol": 1e-06,
+      "abs_tol": 1e-06,
+      "shape": [
+        256,
+        256
+      ],
+      "ac": "AC-6"
+    }
+  ],
+  "manifest_checks": [
+    {
+      "field": "l1_only/config_hash",
+      "actual": "dce6f8fc91cc16ad5678b5ba907d09e4ac78c805cf6e6379f592ff09320126cf",
+      "reference": "dce6f8fc91cc16ad5678b5ba907d09e4ac78c805cf6e6379f592ff09320126cf",
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1_only/output_file_hashes_populated",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6 / AC-7"
+    },
+    {
+      "field": "l1_only/input_file_hashes_match_golden",
+      "actual": {
+        "tle_file": "a982661d67bc25a451b382e516d19ee4d79b71c47fbe6c274b6ea260581354b2",
+        "ionex_file": "ddca2913df79985c6ac68d4303a7333ca6680c46a3f8a486de6b5534ee692ef2",
+        "era5_file": "a715509fde6b7f9a50a9ac2617b2201c9d3a863d3793d68a818565cab12069d5",
+        "dem_file": "d796a25eae49bb4390f4905a2a887fe8e550d1bfcc27b74f359e5684285eee5b",
+        "tile_cache_root": "8ccd2af926498a8cf72d3e4f9b2c925535d286d15a6fb6209e54c53eb7674a27"
+      },
+      "reference": {
+        "tle_file": "a982661d67bc25a451b382e516d19ee4d79b71c47fbe6c274b6ea260581354b2",
+        "ionex_file": "ddca2913df79985c6ac68d4303a7333ca6680c46a3f8a486de6b5534ee692ef2",
+        "era5_file": "a715509fde6b7f9a50a9ac2617b2201c9d3a863d3793d68a818565cab12069d5",
+        "dem_file": "d796a25eae49bb4390f4905a2a887fe8e550d1bfcc27b74f359e5684285eee5b",
+        "tile_cache_root": "8ccd2af926498a8cf72d3e4f9b2c925535d286d15a6fb6209e54c53eb7674a27"
+      },
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1_only/data_snapshot_id_matches_config",
+      "actual": "golden_v1",
+      "reference": "golden_v1",
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1_only/fallbacks_used_matches_golden",
+      "actual": [
+        "L1: IONEX load failed (Compressed file ended before the end-of-stream marker was reached); using default TEC=10.0",
+        "L1: ERA5 unavailable (/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/data/l1_space/data/data_stream-oper_stepType-instant.nc); using simplified atmospheric model"
+      ],
+      "reference": [
+        "L1: IONEX load failed (Compressed file ended before the end-of-stream marker was reached); using default TEC=10.0",
+        "L1: ERA5 unavailable (/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/data/l1_space/data/data_stream-oper_stepType-instant.nc); using simplified atmospheric model"
+      ],
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1_only/timestamp_utc_is_utc_aware",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-2"
+    },
+    {
+      "field": "l1_only/frame_id_non_empty",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-3"
+    },
+    {
+      "field": "l1_only/config_hash_stable_across_runs",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1_only/output_hashes_stable_across_runs",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2_composite/config_hash",
+      "actual": "dce6f8fc91cc16ad5678b5ba907d09e4ac78c805cf6e6379f592ff09320126cf",
+      "reference": "dce6f8fc91cc16ad5678b5ba907d09e4ac78c805cf6e6379f592ff09320126cf",
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2_composite/output_file_hashes_populated",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6 / AC-7"
+    },
+    {
+      "field": "l1l2_composite/input_file_hashes_match_golden",
+      "actual": {
+        "tle_file": "a982661d67bc25a451b382e516d19ee4d79b71c47fbe6c274b6ea260581354b2",
+        "ionex_file": "ddca2913df79985c6ac68d4303a7333ca6680c46a3f8a486de6b5534ee692ef2",
+        "era5_file": "a715509fde6b7f9a50a9ac2617b2201c9d3a863d3793d68a818565cab12069d5",
+        "dem_file": "d796a25eae49bb4390f4905a2a887fe8e550d1bfcc27b74f359e5684285eee5b",
+        "tile_cache_root": "8ccd2af926498a8cf72d3e4f9b2c925535d286d15a6fb6209e54c53eb7674a27"
+      },
+      "reference": {
+        "tle_file": "a982661d67bc25a451b382e516d19ee4d79b71c47fbe6c274b6ea260581354b2",
+        "ionex_file": "ddca2913df79985c6ac68d4303a7333ca6680c46a3f8a486de6b5534ee692ef2",
+        "era5_file": "a715509fde6b7f9a50a9ac2617b2201c9d3a863d3793d68a818565cab12069d5",
+        "dem_file": "d796a25eae49bb4390f4905a2a887fe8e550d1bfcc27b74f359e5684285eee5b",
+        "tile_cache_root": "8ccd2af926498a8cf72d3e4f9b2c925535d286d15a6fb6209e54c53eb7674a27"
+      },
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2_composite/data_snapshot_id_matches_config",
+      "actual": "golden_v1",
+      "reference": "golden_v1",
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2_composite/fallbacks_used_matches_golden",
+      "actual": [
+        "L1: IONEX load failed (Compressed file ended before the end-of-stream marker was reached); using default TEC=10.0",
+        "L1: ERA5 unavailable (/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/data/l1_space/data/data_stream-oper_stepType-instant.nc); using simplified atmospheric model"
+      ],
+      "reference": [
+        "L1: IONEX load failed (Compressed file ended before the end-of-stream marker was reached); using default TEC=10.0",
+        "L1: ERA5 unavailable (/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/data/l1_space/data/data_stream-oper_stepType-instant.nc); using simplified atmospheric model"
+      ],
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2_composite/timestamp_utc_is_utc_aware",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-2"
+    },
+    {
+      "field": "l1l2_composite/frame_id_non_empty",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-3"
+    },
+    {
+      "field": "l1l2_composite/config_hash_stable_across_runs",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2_composite/output_hashes_stable_across_runs",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2l3_composite/config_hash",
+      "actual": "dce6f8fc91cc16ad5678b5ba907d09e4ac78c805cf6e6379f592ff09320126cf",
+      "reference": "dce6f8fc91cc16ad5678b5ba907d09e4ac78c805cf6e6379f592ff09320126cf",
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2l3_composite/output_file_hashes_populated",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6 / AC-7"
+    },
+    {
+      "field": "l1l2l3_composite/input_file_hashes_match_golden",
+      "actual": {
+        "tle_file": "a982661d67bc25a451b382e516d19ee4d79b71c47fbe6c274b6ea260581354b2",
+        "ionex_file": "ddca2913df79985c6ac68d4303a7333ca6680c46a3f8a486de6b5534ee692ef2",
+        "era5_file": "a715509fde6b7f9a50a9ac2617b2201c9d3a863d3793d68a818565cab12069d5",
+        "dem_file": "d796a25eae49bb4390f4905a2a887fe8e550d1bfcc27b74f359e5684285eee5b",
+        "tile_cache_root": "8ccd2af926498a8cf72d3e4f9b2c925535d286d15a6fb6209e54c53eb7674a27"
+      },
+      "reference": {
+        "tle_file": "a982661d67bc25a451b382e516d19ee4d79b71c47fbe6c274b6ea260581354b2",
+        "ionex_file": "ddca2913df79985c6ac68d4303a7333ca6680c46a3f8a486de6b5534ee692ef2",
+        "era5_file": "a715509fde6b7f9a50a9ac2617b2201c9d3a863d3793d68a818565cab12069d5",
+        "dem_file": "d796a25eae49bb4390f4905a2a887fe8e550d1bfcc27b74f359e5684285eee5b",
+        "tile_cache_root": "8ccd2af926498a8cf72d3e4f9b2c925535d286d15a6fb6209e54c53eb7674a27"
+      },
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2l3_composite/data_snapshot_id_matches_config",
+      "actual": "golden_v1",
+      "reference": "golden_v1",
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2l3_composite/fallbacks_used_matches_golden",
+      "actual": [
+        "L1: IONEX load failed (Compressed file ended before the end-of-stream marker was reached); using default TEC=10.0",
+        "L1: ERA5 unavailable (/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/data/l1_space/data/data_stream-oper_stepType-instant.nc); using simplified atmospheric model"
+      ],
+      "reference": [
+        "L1: IONEX load failed (Compressed file ended before the end-of-stream marker was reached); using default TEC=10.0",
+        "L1: ERA5 unavailable (/home/Users_Work_Space/zsfang/Satellite-Ground-Radiomap/data/l1_space/data/data_stream-oper_stepType-instant.nc); using simplified atmospheric model"
+      ],
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2l3_composite/timestamp_utc_is_utc_aware",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-2"
+    },
+    {
+      "field": "l1l2l3_composite/frame_id_non_empty",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-3"
+    },
+    {
+      "field": "l1l2l3_composite/config_hash_stable_across_runs",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6"
+    },
+    {
+      "field": "l1l2l3_composite/output_hashes_stable_across_runs",
+      "actual": true,
+      "reference": true,
+      "passed": true,
+      "ac": "AC-6"
+    }
+  ],
+  "rel_tol": 0.0001,
+  "abs_tol": 0.01
+}
